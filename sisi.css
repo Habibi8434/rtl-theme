@@ -1,0 +1,134 @@
+@charset "utf-8";
+@font-face{
+	font-family:nastaliq;src:url("font/IranNastaliq.ttf") format(truetype);
+}
+@font-face{
+	font-family:kosar;src:url("font/Mj_Thameen Light_0.ttf") format(truetype);
+}
+@font-face{
+	font-family:nazanin;src:url("font/Far_Nazanin.ttf") format(truetype);
+}
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family:kosar;
+}
+html{
+scroll-behavior: smooth;
+}
+.header{
+	width: auto;
+	height: 700px;
+	background-image: url("image/1.jpg");
+	background-repeat: no-repeat;
+	background-position:bottom;
+	background-size: cover;
+	background-color:rgba(0,0,0,0.8);
+	background-blend-mode: multiply;
+	display: block;
+}
+.nav-list{
+	list-style-type: none;
+	color: white;
+	text-align: center;
+	padding: 45px;
+}
+.nav-itme{
+	display: inline-block;
+	padding: 0 20px;
+}
+.nav-itme:hover{
+	color: orange;
+}
+.nav-itme a{
+text-decoration: none;
+color: white;
+}
+.title{
+display:block;
+	color: white;
+	margin-top: 100px;
+	margin-right:140px;
+	font-size: 40px;
+}
+.irankod{
+	color: orange;
+}
+.desription{
+	color: white;
+	margin:30px 140px;
+}
+.member-nav{
+width: auto;
+height: 700px;
+background-color:white;
+}
+.members{
+border:1px solid;
+	text-align: center;
+padding: 30px;
+font-size:30px;
+box-shadow:10px 20px 50px #000000;
+}
+.persons{
+	width: 30%;
+	height: 600px;
+	display: inline-block;
+	border: 1px solid;
+	margin-top: 30px;
+}
+.member-pic{
+	width:100%;
+	height:40%
+}
+.persons p{
+	font-size: 20px
+}
+.aboutus{
+	width: 100%;
+	height: 700px;
+	background-image: url("image/2.jpg");
+	background-color: rgba(0,0,0,0.5);
+	background-blend-mode: multiply;
+	text-align: center;
+	padding-top: 40px;
+	color: white;
+}
+.circle{
+ width:600px;
+ height: 600px;
+ background-color: rgba(135,135,135,0.5);
+ margin:auto;
+ border-radius: 50%;
+ padding-top: 50px;	
+}
+.circle h5{
+	width: 450px;
+	margin: auto;
+	margin-top: 70px;
+	font-size: 20px;
+}
+.footer{
+ 	width: 100%;
+	height: 60px;
+	background-color:rgba(0,0,0,1);
+	
+}
+.links{
+	text-align: center;
+}
+.footer li{
+	display: inline-block;
+	padding: 15px 40px;
+	width:30px;
+	height: 30px;
+}
+.footer li img{
+	width:40px;
+	height: 40px;
+}
+.links-itme{
+	width:50px;
+	height: 50px;
+}
